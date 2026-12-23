@@ -1,7 +1,0 @@
-services:
-  charts:
-    image: quay.io/jupyter/datascience-notebook:latest
-    working_dir: /home/jovyan/work
-    volumes:
-      - .:/home/jovyan/work
-    command: jupyter nbconvert --execute --to html charts.ipynb
