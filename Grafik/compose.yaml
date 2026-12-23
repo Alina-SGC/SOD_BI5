@@ -4,4 +4,4 @@ services:
     working_dir: /home/jovyan/work
     volumes:
       - .:/home/jovyan/work
-    command: jupyter nbconvert --execute --to html charts.ipynb
+    command: jupyter nbconvert --execute --to notebook --inplace charts.ipynb
